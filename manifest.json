@@ -1,0 +1,9 @@
+{
+  "name": "For You, My Love",
+  "short_name": "My Love",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#2b0a1a",
+  "theme_color": "#ff4d79",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
